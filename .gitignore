@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+
+# Build artifacts
+bin/
+build/
+Libs/
+output/
+!output/.gitkeep
+
+# Katalon Reports
+Reports/
+
+# Logs and temp files
+logs/
+*.log
+.tmp/
+.cache/
+
+# Katalon-specific folders
+.settings/
+Data Files/Generated/
+console.properties
+
+# Katalon screenshots (IMPORTANT)
+Screenshots/
+*.png
+
+# IDE files
+.classpath
+.project
+
+# System files
+.DS_Store
+Thumbs.db
